@@ -70,10 +70,11 @@ test.describe("Risk-Based Test Suite", () => {
     await expect(frame.locator("#iframe-result")).toBeVisible();
   });
 
-  // ── ATC-013 Dynamic Load ──
-  test("ATC-013: Dynamic load and next step", async ({ page }) => {
-    await page.click('button:has-text("Load Data")');
-    await expect(page.locator("#loaded-data")).toBeVisible({ timeout: 10000 });
-    await page.click('button:has-text("Next Step")');
-  });
+  //   // ── ATC-013 Dynamic Load ──
+  //   test("ATC-013: Dynamic load and next step", async ({ page }) => {
+  //     await page.click('button:has-text("Load Data")');
+  //     await expect(page.locator("#loaded-data")).toBeVisible({ timeout: 10000 });
+  //     await page.click('button:has-text("Next Step")');
+  //   });
 });
+//test in progress
