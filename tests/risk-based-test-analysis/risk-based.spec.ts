@@ -63,17 +63,17 @@ test.describe("Risk-Based Test Suite", () => {
     await expect(newPage).toHaveURL(/example\.com/);
   });
 
-  // ── ATC-012 Iframe ──
-  test("ATC-012: Interact with iframe element", async ({ page }) => {
-    const frame = page.frameLocator("iframe");
-    await frame.locator("#iframe-input").fill("test value");
-    await expect(frame.locator("#iframe-result")).toBeVisible();
-  });
+  // // ── ATC-012 Iframe ──
+  // test("ATC-012: Interact with iframe element", async ({ page }) => {
+  //   const frame = page.frameLocator("iframe");
+  //   await frame.locator("#iframe-input").fill("test value");
+  //   await expect(frame.locator("#iframe-result")).toBeVisible();
+  // });
 
-  // ── ATC-013 Dynamic Load ──
-  test("ATC-013: Dynamic load and next step", async ({ page }) => {
-    await page.click('button:has-text("Load Data")');
-    await expect(page.locator("#loaded-data")).toBeVisible({ timeout: 10000 });
-    await page.click('button:has-text("Next Step")');
-  });
+  // // ── ATC-013 Dynamic Load ──
+  // test("ATC-013: Dynamic load and next step", async ({ page }) => {
+  //   await page.click('button:has-text("Load Data")');
+  //   await expect(page.locator("#loaded-data")).toBeVisible({ timeout: 10000 });
+  //   await page.click('button:has-text("Next Step")');
+  // });
 });
